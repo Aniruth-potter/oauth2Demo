@@ -1,0 +1,17 @@
+package com.security.demo.serviceImpl;
+
+import org.springframework.stereotype.Service;
+
+import com.security.demo.model.User;
+import com.security.demo.service.UserService;
+
+@Service
+public class UserServiceImpl implements UserService {
+
+	@Override
+	public User createUser() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

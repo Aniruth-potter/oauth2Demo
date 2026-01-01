@@ -1,0 +1,14 @@
+package com.security.demo.serviceImpl;
+
+import com.security.demo.model.User;
+import com.security.demo.service.UserService;
+
+public class UserServiceImpl implements UserService {
+
+	@Override
+	public User createUser() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

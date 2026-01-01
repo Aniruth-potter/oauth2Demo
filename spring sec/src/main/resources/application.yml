@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: https://dev-vyyko36q78eum4hx.us.auth0.com/.well-known/jwks.json
+
+          logging:
+  level:
+    org.springframework.security.oauth2.jwt: TRACE
+
+
+
+

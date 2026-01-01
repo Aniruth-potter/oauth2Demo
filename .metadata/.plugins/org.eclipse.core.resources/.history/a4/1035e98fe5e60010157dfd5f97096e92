@@ -1,0 +1,17 @@
+package com.security.demo.model;
+
+import java.time.LocalDate;
+
+import jakarta.validation.constraints.Email;
+import lombok.Data;
+
+@Data
+public class User {
+
+	private Long id;
+	private String FirstName;
+	private String LastName;
+	private Email email;
+	private Long mobile;
+	private LocalDate DOB;
+}
